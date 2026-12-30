@@ -1,0 +1,24 @@
+Origin: Richix Repo
+Label: Richix Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Richix iOS tweaks
+Date: Wed, 30 Dec 2026 12:38:53 GMT
+MD5Sum:
+ f07a4e19a0d99f9195ceca4add6cedd9 1119 Packages
+ ed0d58290dc924b9f4725a126857e05e 685 Packages.bz2
+ 4b48259d5965edf39a431a2a6849732f 692 Packages.xz
+ 182fd9e57faf499f9e5f2a5a7f8bf29b 621 Packages.zst
+SHA1:
+ 03005af09c7a7a2f4c315d630a3b204bafd36364 1119 Packages
+ 3f2286e81292a9b088b435658256f2dad5e393a4 685 Packages.bz2
+ 10167bcdd2738a2901b17715b1c51cdd61a43d92 692 Packages.xz
+ 03bb8947fd74455e0199cba6bf8c3790abb41bb0 621 Packages.zst
+SHA256:
+ a03eb16e611b1f473d337a1f9109b5ba1bdc2574071b83990ebec173b10dc039 1119 Packages
+ 94740d775f26876e5ef5cdac422a6d4f161953a1e4b6dfa4d0c9b2f1dbee54f3 685 Packages.bz2
+ 9416621bf1ede91f0f9e9f0e918464580f40caa430ca3b1f2db151e4b0cf4244 692 Packages.xz
+ 22b64e8857a1b972c14c08fb8e3517bf3c7d071a3be27f8d2a2d6b629c1927f7 621 Packages.zst

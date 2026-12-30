@@ -14,3 +14,19 @@ Description: An awesome MobileSubstrate tweak!
 Author: Richix
 Name: RebootButton
 
+Package: com.cppcrafter.hyperabout
+Name: HyperAbout
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: HyperOS-inspired About page for iPhone X on iOS 16. Native system information and actions are preserved.
+Maintainer: cppcrafter
+Author: cppcrafter
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate (>= 0.9.5000)
+Installed-Size: 96
+Filename: ./debs/com.cppcrafter.hyperabout_1.0.0_iphoneos-arm64.deb
+Size: 14644
+MD5sum: bbf950370e795b5d8d5720ae08511592
+SHA1: 323e569e0c83860121815716987b0bd84bfb11e6
+SHA256: d891e74d58b63b40d09b13ebaadb132dd2fb43e873992f8b270bbfdd25896887
+

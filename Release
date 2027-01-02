@@ -6,19 +6,19 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Richix iOS tweaks
-Date: Wed, 30 Dec 2026 12:47:52 GMT
+Date: Sat, 02 Jan 2027 01:15:31 GMT
 MD5Sum:
- 0391e64e518eb857a95a84d9f31cce5b 1138 Packages
- 026eea3b4567f150ad00abd0203a66c0 703 Packages.bz2
- 8a7f43aeed7985bd0a200f8d45c0beeb 700 Packages.xz
- 4276bcb49eee3dec260e75df103c3f3b 631 Packages.zst
+ bd6ff0dbc273d4bcef3a3e741c49c676 1715 Packages
+ fc8f21d2f31b5aa6af017cc8b85e7ba7 917 Packages.bz2
+ b4595a35d6acd86cdb8c9532af07f835 876 Packages.xz
+ 6f50030227e1b955e902a35942c734eb 804 Packages.zst
 SHA1:
- 1492f162db3ccd188e6ca92176e56039e9dbdbca 1138 Packages
- 5501996b5b28c035bafcd2eaeaf01f8567509035 703 Packages.bz2
- 0cda32bab98d1a0824da0b3f0ce516207dac93e5 700 Packages.xz
- 8fcdec469f03be435cfc6a7716d94c39a12b2fe2 631 Packages.zst
+ 7e2cd0d87a1b803912306840755f9d23b1b53de8 1715 Packages
+ f5af821d041d6dd1f5c4017432a455dc36e18ee8 917 Packages.bz2
+ 4caab166accfa415590e436252a170a955e21450 876 Packages.xz
+ a5cbcb5c3f8d6cf5bbe043842ea37076835d89b0 804 Packages.zst
 SHA256:
- 54a64fb5af675b6001883dddfbf01b6a82908a7c76302c7bd4258ddc75a7fc68 1138 Packages
- e1ef4beab9ce743fb0743b0bd0d3de8502c03d12bb7b8691447454fd447e0cfe 703 Packages.bz2
- dd9c1d1285c15edb3e543080a57b6f53f5f8e1a3c9d72fae6ce8e8f8e2448b65 700 Packages.xz
- 9c6edd8da5b223d3c48d04b2f18214d42d06c661de133991175c80becbf4a21f 631 Packages.zst
+ dc7290c816e9b33054d77dea83239fca5cee80eb0889ad70c2a3f0429f54cdc9 1715 Packages
+ 1a40a721f1953df36906f835cf7f8b6d83de8b6729aff320374ceaced2d5e875 917 Packages.bz2
+ 0b9a83d9e3459eda86ff22a8cd6ce63ec954c771eb4a56a69846a7d052a4eafe 876 Packages.xz
+ c3c03088f2819cb1bfadd62b3d62427215c02a7b2372ed383a23577acaba599b 804 Packages.zst

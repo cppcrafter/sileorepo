@@ -30,3 +30,19 @@ MD5sum: 011c3fbfd7fc0a915abd9d8eded6559d
 SHA1: 376a65adea5527433ac9fd8f93b1b3a5f7695ae7
 SHA256: 15243a42b1a7a05201d7db86115865ed471b3f9a5816dc6487d260a5f5a0c143
 
+Package: com.cppcrafter.clockstretch
+Name: ClockStretch
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Vertically stretch the original iOS 16 Lock Screen clock. Rootless iPhone X.
+Maintainer: cppcrafter
+Author: cppcrafter
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+Installed-Size: 80
+Filename: ./debs/com.cppcrafter.clockstretch_1.0.0_iphoneos-arm64.deb
+Size: 12228
+MD5sum: e3cfef2dde2e7ed1cc43c9a37c6f2564
+SHA1: 18142a68c8f5b3e543ad3fd34bee584025d8d68f
+SHA256: 3ed9c4de7e8f1b7e3744aa8752cb38e414c6285b9827827977bbfbbbdadddc09
+
